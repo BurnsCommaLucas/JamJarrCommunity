@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in JamJarr isn't working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Two quick things first:
+        - If this is about connecting to a server, check the [FAQ](https://jamjarr.media/faq.html) first in case your question is already covered there.
+        - Take a look through [existing issues](https://github.com/BurnsCommaLucas/JamJarrCommunity/issues) so we're not duplicating reports.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false
+
+  - type: input
+    id: jamjarr-version
+    attributes:
+      label: JamJarr version
+      placeholder: Settings → About
+    validations:
+      required: true
+
+  - type: input
+    id: tvos-version
+    attributes:
+      label: tvOS version
+      placeholder: e.g. tvOS 26.1
+    validations:
+      required: true
+
+  - type: input
+    id: apple-tv-model
+    attributes:
+      label: Apple TV model
+      placeholder: e.g. Apple TV 4K (3rd generation)
+    validations:
+      required: false
+
+  - type: dropdown
+    id: server
+    attributes:
+      label: Which server is involved?
+      options:
+        - Jellyfin
+        - Seerr (Jellyseerr/Overseerr)
+        - Both
+        - Neither / not server-related
+    validations:
+      required: true
+
+  - type: input
+    id: server-version
+    attributes:
+      label: Server version(s)
+      placeholder: e.g. Jellyfin 10.9.x, Jellyseerr 2.x
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or a recording
+      description: Anything that shows what went wrong.
+    validations:
+      required: false
